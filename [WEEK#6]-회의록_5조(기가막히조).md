@@ -81,6 +81,9 @@
 
 <img width="747" height="321" alt="Screenshot 2025-10-14 at 8 00 03 PM" src="https://github.com/user-attachments/assets/4ab0581a-8707-407a-b85c-137731cfb963" />
 
+<img width="493" height="637" alt="Screenshot 2025-10-14 at 10 48 08 PM" src="https://github.com/user-attachments/assets/56f22fe7-c392-4de1-b3fc-09795694d5d0" />
+
+
 <br> 
 
 # 활동점검표
@@ -104,7 +107,7 @@
 |구분|커밋(6주차/누적)|이슈(6주차/누적)|PR(6주차/누적)|기타(6주차/누적)|
 |:---:|---|---|---|---|
 |김경렬|3회/10회|1회/3회|1회/3회|충돌: 0회|
-|강지연|3회/7회|1회/3회|1회/3회|충돌: 0회/1회|
+|강지연|3회/8회|1회/3회|1회/3회|충돌: 0회/1회|
 |정유빈|3회/7회|1회/3회|1회/3회|충돌: 0회|
 
 
