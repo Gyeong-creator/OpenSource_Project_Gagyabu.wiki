@@ -62,11 +62,25 @@
 <br> 
 
 ### 💡 커밋내용(2회를 초과하는 커밋 이미지는 생략하였음)
+
 <img width="663" height="146" alt="Screenshot 2025-10-08 at 6 29 29 PM" src="https://github.com/user-attachments/assets/deaa49c7-f67f-418b-95d7-1955db58453b" />
 <img width="664" height="141" alt="Screenshot 2025-10-08 at 6 29 50 PM" src="https://github.com/user-attachments/assets/852e34d3-576e-43c8-b549-c2e937173e63" />
 <img width="662" height="141" alt="Screenshot 2025-10-08 at 6 30 04 PM" src="https://github.com/user-attachments/assets/c4129d56-4766-4eaf-a5a5-4e6f72cc8cf2" />
 
+
+<br> 
+
+### 💡 PR
+
+<img width="720" height="209" alt="Screenshot 2025-10-14 at 8 01 52 PM" src="https://github.com/user-attachments/assets/d99f7b74-a8cf-48a1-89f7-f4f27b2eadb7" />
+
+
 <br>
+
+### 💡 전체 로그
+
+<img width="747" height="321" alt="Screenshot 2025-10-14 at 8 00 03 PM" src="https://github.com/user-attachments/assets/4ab0581a-8707-407a-b85c-137731cfb963" />
+
 <br> 
 
 # 활동점검표
@@ -85,9 +99,11 @@
 <br>
 
 # 팀원별 활동 규칙 할당량 체크 
+
+
 |구분|커밋(6주차/누적)|이슈(6주차/누적)|PR(6주차/누적)|기타(6주차/누적)|
 |:---:|---|---|---|---|
-|김경렬|3회/9회|1회/3회|1회/3회|충돌: 0회|
+|김경렬|3회/10회|1회/3회|1회/3회|충돌: 0회|
 |강지연|3회/7회|1회/3회|1회/3회|충돌: 0회/1회|
 |정유빈|3회/7회|1회/3회|1회/3회|충돌: 0회|
 
